@@ -2,7 +2,7 @@
 layout: single
 title:  "Switching an LED with a Transistor"
 categories: [Digital Logic Design]
-date: 2026-12-12
+date: 2026-12-01
 classes: wide
 tags:
   - Digital Logic Design
