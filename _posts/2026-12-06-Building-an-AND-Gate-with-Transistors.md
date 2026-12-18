@@ -2,7 +2,7 @@
 layout: single
 title:  "Building an AND Gate with Transistors"
 categories: [Digital Logic Design]
-date: 2026-12-12
+date: 2026-12-06
 classes: wide
 tags:
   - Digital Logic Design
