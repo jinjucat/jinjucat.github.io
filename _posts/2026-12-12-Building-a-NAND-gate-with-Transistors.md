@@ -1,3 +1,15 @@
+---
+layout: single
+title:  "Building a NAND Gate with Transistors"
+categories: [Digital Logic Design]
+date: 2026-12-12
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
+
 In this post, we rearrange the two transistors from parallel to series and turn the circuit into a NAND gate!
 
 ## Revising what a NAND gate does
