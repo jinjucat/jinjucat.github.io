@@ -1,3 +1,15 @@
+---
+layout: single
+title:  "Building a NOT Gate with Transistors"
+categories: [Digital Logic Design]
+date: 2026-12-12
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
+
 This is the second post in the Digital Logic Design blog series where we are playing with transistors. The first post explained how a single transistor switches an LED on and off. This post builds on that circuit and turns it into a NOT gate.
 
 If you haven't read the first post, I highly recommend that you read it because this one assumes you understand what electrons are, how a resistor limits current, how an LED lights up, and how the transistor's internal switch works.
