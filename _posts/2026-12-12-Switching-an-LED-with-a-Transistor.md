@@ -1,3 +1,14 @@
+---
+layout: single
+title:  "Switching an LED with a Transistor"
+categories: [Digital Logic Design]
+date: 2026-12-12
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
 
 This blog explains every single thing that happens when we use a transistor to turn an LED on and off. By the end we will understand what electrons are doing inside each part, why each part is where it is, and why nothing else would work!
 
