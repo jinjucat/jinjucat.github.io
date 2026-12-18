@@ -2,7 +2,7 @@
 layout: single
 title:  "Building an OR Gate with Transistors"
 categories: [Digital Logic Design]
-date: 2026-12-12
+date: 2026-12-05
 classes: wide
 tags:
   - Digital Logic Design
