@@ -1,3 +1,15 @@
+---
+layout: single
+title:  "Building a NOR Gate with Transistors"
+categories: [Digital Logic Design]
+date: 2026-12-12
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
+
 In this post, we add a second transistor to the NOT gate and turn it into a NOR gate. If you haven't covered the NOT gate circuit yet, it helps to go back and review it first, as this build assumes we understand the pull-up resistor, the two routes from pin 2, and why the transistor wins when it is on.
 
 ## Revising what a NOR gate does...
