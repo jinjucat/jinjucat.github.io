@@ -1,12 +1,15 @@
 ---
-
-layout: single title: "Half Adder" categories: [Digital Logic Design] date: 2026-12-1 classes: wide tags:
-
-- Digital Logic Design
-- dld
-- Hardware
-
+layout: single
+title:  "Half Adder"
+categories: [Digital Logic Design]
+date: 2026-11-18
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
 ---
+
 
 So far, every circuit we built was a single gate. In this post we join two gates together and get something that actually does math that is a circuit that **adds two bits**. It is called a **half adder**, and it is the first step toward understanding how a computer adds numbers.
 
