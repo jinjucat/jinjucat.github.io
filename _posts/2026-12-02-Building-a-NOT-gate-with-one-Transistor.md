@@ -2,7 +2,7 @@
 layout: single
 title:  "Building a NOT Gate with Transistors"
 categories: [Digital Logic Design]
-date: 2026-12-12
+date: 2026-12-02
 classes: wide
 tags:
   - Digital Logic Design
