@@ -1,3 +1,15 @@
+---
+layout: single
+title:  "Building an OR Gate with Transistors"
+categories: [Digital Logic Design]
+date: 2026-12-12
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
+
 This is the fifth post in the Digital Logic Design blog series where we are dealing with transistors. The previous posts covered the transistor switch, the NOT gate, the NOR gate, and the NAND gate. In this post, we combine a NOR gate and a NOT gate to build an OR gate. If we haven't covered the NOR gate and NOT gate circuits yet, it helps to go back and review them first, as this build assumes we understand how both work.
 
 ## Revising what an OR gate does...
