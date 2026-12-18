@@ -1,3 +1,15 @@
+---
+layout: single
+title:  "Understanding the NE555P Timer"
+categories: [Digital Logic Design]
+date: 2026-12-16
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
+
 This guide walks you through building a blinking LED circuit using the NE555P timer chip on a breadboard. Every connection is explained not just what to connect, but why it needs to be connected that way.
 
 ## So what is a timer chip?
