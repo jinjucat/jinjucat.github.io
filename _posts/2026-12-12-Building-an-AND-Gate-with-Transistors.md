@@ -1,3 +1,14 @@
+---
+layout: single
+title:  "Building an AND Gate with Transistors"
+categories: [Digital Logic Design]
+date: 2026-12-12
+classes: wide
+tags:
+  - Digital Logic Design
+  - dld
+  - Hardware
+---
 
 This is the fifth post in the Digital Logic Design blog series. The previous posts covered the transistor switch, the NOT gate, the NOR gate, and the NAND gate. In this post, we combine a NAND gate and a NOT gate to build an AND gate. If you haven't covered the NAND gate and NOT gate circuits yet, it helps to go back and review them first, as this build assumes we understand how both work.
 
